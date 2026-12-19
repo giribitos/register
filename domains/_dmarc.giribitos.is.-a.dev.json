@@ -1,0 +1,11 @@
+{
+  "owner": {
+    "username": "giribitos",
+    "email": "giribitos@gmail.com"
+  },
+  "records": {
+    "TXT": [
+      "v=DMARC1; p=none;"
+    ]
+  }
+}
