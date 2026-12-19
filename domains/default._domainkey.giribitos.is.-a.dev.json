@@ -1,0 +1,11 @@
+{
+  "owner": {
+    "username": "tu-usuario-de-github",
+    "email": "tu-correo-personal@ejemplo.com"
+  },
+  "records": {
+    "TXT": [
+      "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA6qXzAa76Bi4wqPQHGf2YCBpxkGdt9DfY/c436SpG6x0F/QkH/VonKgyE72AHUd5+SivBJiHCUKTvP3BXaD1UIlejLSvn1KzfwLI4XOZai8123909YrKip6xzZN6cqvbFLCeiQdCnQJuvD40W45dYIqemRzS4iHjyKs9NrksDf/z/sAJ6GOGhrctgpnoh0qlpL;"
+    ]
+  }
+}
